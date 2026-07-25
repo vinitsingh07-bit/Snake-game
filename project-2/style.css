@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    background-color: #4ecb55;
+    width: 30%;
+    padding: 50px;
+    display: flex;
+    margin-left: 35%;
+    margin-top: 9%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border-radius: 50px;
+}
+.color-code{
+    font-size: 40px;
+    font-weight: bold;
+    color: #000a01;
+}
+button{
+    width: 250px;
+    height: 90px;
+    border: none;
+    border-radius: 50px;
+    font-size: 25px;
+
+}

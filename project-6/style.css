@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 20px;
+    width: 39%;
+    height: 70%;
+
+
+    gap: 50px;
+    
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.usercontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+}
+
+.user-input-container {
+    display: flex;
+
+    gap: 90px;
+}
+#username {
+    display: flex;
+    width: 350px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+#search {
+    display:flex;
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.progress{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+#easy-progress-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    background-color: #50d17f;
+    border: 1px solid #045116;
+    border-radius:50%;
+    height: 130px;
+    width: 130px;
+    color: #007BFF;
+    font-size: 20px;
+    font-weight: bold;
+    background: conic-gradient(green var(--progress-degree, 40%), #50d17f 0%);
+    
+}
+
+
+#medium-progress-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    background-color: #f7d154;
+    border: 1px solid #bfae3c;
+    border-radius:50%;
+    height: 130px;
+    width: 130px;
+    color: #007BFF;
+    font-size: 20px;
+    font-weight: bold;
+    background: conic-gradient(yellow var(--progress-degree, 40%), #f7d154 0%);
+}
+#hard-progress-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    background-color: #f15454;
+    border: 1px solid #b43c3c;
+    border-radius:50%;
+    height: 130px;
+    width: 130px;
+    color: #007BFF;
+    font-size: 20px;
+    font-weight: bold;
+    background: conic-gradient(red var(--progress-degree, 40%), #f15454 0%)       ;
+}
